@@ -1,6 +1,4 @@
 # Open Door (Port) Checker (`port_scanner.py`)
-
-## Project Description
 In physical security, you walk the perimeter of a building at night and check every door and window to make sure nothing was accidentally left unlocked. On a computer, those digital doors are called **ports**. 
 
 This Python tool scans a computer's ports (1 through 1,024) to spot any open doors and peeks inside to see what software is running behind them—helping defenders find weak spots before attackers do.
